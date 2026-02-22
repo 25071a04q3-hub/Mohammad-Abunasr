@@ -1,0 +1,7 @@
+{
+  "name": "Gesture CAD",
+  "description": "A gesture-based AutoCAD drawing tool using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
